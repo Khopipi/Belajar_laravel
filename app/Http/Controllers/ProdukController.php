@@ -10,8 +10,8 @@ class ProdukController extends Controller
 {
     public function index(Request $request){
         $toko = [
-            'nama_toko' => 'GG Store',
-            'alamat' => 'Surabaya',
+            'nama_toko' => 'toko kopipi',
+            'alamat' => 'JL. Siwalan No. 123',
             'type' => 'Ruko'
         ];
         $query = $request->input('q');

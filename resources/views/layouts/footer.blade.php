@@ -11,5 +11,5 @@
     }
 </style>
 <div class="footer">
-    <span>@Copyright anass</span>
+    <span>@Copyright kopipi sak nomer</span>
 </div> --}}
